@@ -3,57 +3,61 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/guilhermevieirap/"><img src="https://img.shields.io/badge/LinkedIn-F5F5F7?style=for-the-badge&logo=linkedin&logoColor=111113" alt="LinkedIn"></a>
-  <a href="mailto:guiilhermev99@gmail.com"><img src="https://img.shields.io/badge/E--mail-F5F5F7?style=for-the-badge&logo=gmail&logoColor=111113" alt="E-mail"></a>
-  <img src="https://img.shields.io/badge/Santos%2C%20SP-2A2A2F?style=for-the-badge" alt="Localização">
+  <a href="https://www.linkedin.com/in/guilhermevieirap/"><img src="https://img.shields.io/badge/INSERT%20COIN-LinkedIn-F5B301?style=for-the-badge&logo=linkedin&logoColor=0A2A4A&labelColor=0A4A73" alt="LinkedIn"></a>
+  <a href="mailto:guiilhermev99@gmail.com"><img src="https://img.shields.io/badge/PLAY-E--mail-F5B301?style=for-the-badge&logo=gmail&logoColor=0A2A4A&labelColor=0A4A73" alt="E-mail"></a>
+  <img src="https://img.shields.io/badge/MESA-Santos%2C%20SP-1CA7A1?style=for-the-badge&labelColor=0A4A73" alt="Localização">
 </p>
 
 <br>
 
-## ◼ Sobre
+## 🎣 Sobre
 
 Atuo como **Analista de Dados na PwC Brasil** desde 2023, transformando processos manuais em rotinas automatizadas e dados em painéis de apoio à decisão. Sou tecnólogo em Análise e Desenvolvimento de Sistemas pela FATEC Rubens Lara.
 
 Meu foco é entregar soluções confiáveis e escaláveis, com impacto mensurável em tempo, qualidade e controle.
 
-| Resultado | Impacto |
+<br>
+
+## 🪙 Tabela de prêmios
+
+| Combinação | Pagamento |
 | :--- | :--- |
-| **Automação de relatórios de auditoria interna** | de 8–16 horas para **poucos minutos** |
-| **Controles de auditoria contínua** | até **90%** menos esforço manual |
-| **Dashboard de contingências jurídicas** (+10 mil processos) | atualização mensal de 3–4 horas para **cerca de 10 minutos** |
+| 🐟🐟🐟 **Automação de relatórios de auditoria interna** | de 8–16 horas para **poucos minutos** |
+| 🐠🐠🐠 **Controles de auditoria contínua** | até **90%** menos esforço manual |
+| 🐡🐡🐡 **Dashboard de contingências jurídicas** (+10 mil processos) | atualização mensal de 3–4 horas para **cerca de 10 minutos** |
 
 <br>
 
-## ◼ Competências
+## 🎰 Iscas (competências)
 
 **Dados e análise**<br>
-<img src="https://img.shields.io/badge/Python-2A2A2F?style=flat-square&logo=python&logoColor=F5F5F7" alt="Python">
-<img src="https://img.shields.io/badge/Pandas-2A2A2F?style=flat-square&logo=pandas&logoColor=F5F5F7" alt="Pandas">
-<img src="https://img.shields.io/badge/NumPy-2A2A2F?style=flat-square&logo=numpy&logoColor=F5F5F7" alt="NumPy">
-<img src="https://img.shields.io/badge/SQL-2A2A2F?style=flat-square" alt="SQL">
-<img src="https://img.shields.io/badge/MySQL-2A2A2F?style=flat-square&logo=mysql&logoColor=F5F5F7" alt="MySQL">
+<img src="https://img.shields.io/badge/Python-0A4A73?style=flat-square&logo=python&logoColor=FFE27A" alt="Python">
+<img src="https://img.shields.io/badge/Pandas-0A4A73?style=flat-square&logo=pandas&logoColor=FFE27A" alt="Pandas">
+<img src="https://img.shields.io/badge/NumPy-0A4A73?style=flat-square&logo=numpy&logoColor=FFE27A" alt="NumPy">
+<img src="https://img.shields.io/badge/SQL-0A4A73?style=flat-square" alt="SQL">
+<img src="https://img.shields.io/badge/MySQL-0A4A73?style=flat-square&logo=mysql&logoColor=FFE27A" alt="MySQL">
 
 **Dados em nuvem e BI**<br>
-<img src="https://img.shields.io/badge/Databricks-2A2A2F?style=flat-square&logo=databricks&logoColor=F5F5F7" alt="Databricks">
-<img src="https://img.shields.io/badge/ADLS%20Gen2-2A2A2F?style=flat-square" alt="ADLS Gen2">
-<img src="https://img.shields.io/badge/Power%20BI-2A2A2F?style=flat-square&logo=powerbi&logoColor=F5F5F7" alt="Power BI">
-<img src="https://img.shields.io/badge/Alteryx-2A2A2F?style=flat-square" alt="Alteryx">
+<img src="https://img.shields.io/badge/Databricks-0A4A73?style=flat-square&logo=databricks&logoColor=FFE27A" alt="Databricks">
+<img src="https://img.shields.io/badge/ADLS%20Gen2-0A4A73?style=flat-square" alt="ADLS Gen2">
+<img src="https://img.shields.io/badge/Power%20BI-0A4A73?style=flat-square&logo=powerbi&logoColor=FFE27A" alt="Power BI">
+<img src="https://img.shields.io/badge/Alteryx-0A4A73?style=flat-square" alt="Alteryx">
 
 **Automação**<br>
-<img src="https://img.shields.io/badge/Power%20Apps-2A2A2F?style=flat-square" alt="Power Apps">
-<img src="https://img.shields.io/badge/Power%20Automate-2A2A2F?style=flat-square" alt="Power Automate">
-<img src="https://img.shields.io/badge/Dataverse-2A2A2F?style=flat-square" alt="Dataverse">
-<img src="https://img.shields.io/badge/SharePoint-2A2A2F?style=flat-square" alt="SharePoint">
+<img src="https://img.shields.io/badge/Power%20Apps-0A4A73?style=flat-square" alt="Power Apps">
+<img src="https://img.shields.io/badge/Power%20Automate-0A4A73?style=flat-square" alt="Power Automate">
+<img src="https://img.shields.io/badge/Dataverse-0A4A73?style=flat-square" alt="Dataverse">
+<img src="https://img.shields.io/badge/SharePoint-0A4A73?style=flat-square" alt="SharePoint">
 
 **Desenvolvimento web**<br>
-<img src="https://img.shields.io/badge/React-2A2A2F?style=flat-square&logo=react&logoColor=F5F5F7" alt="React">
-<img src="https://img.shields.io/badge/TypeScript-2A2A2F?style=flat-square&logo=typescript&logoColor=F5F5F7" alt="TypeScript">
-<img src="https://img.shields.io/badge/Node.js-2A2A2F?style=flat-square&logo=nodedotjs&logoColor=F5F5F7" alt="Node.js">
-<img src="https://img.shields.io/badge/Electron-2A2A2F?style=flat-square&logo=electron&logoColor=F5F5F7" alt="Electron">
+<img src="https://img.shields.io/badge/React-0A4A73?style=flat-square&logo=react&logoColor=FFE27A" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-0A4A73?style=flat-square&logo=typescript&logoColor=FFE27A" alt="TypeScript">
+<img src="https://img.shields.io/badge/Node.js-0A4A73?style=flat-square&logo=nodedotjs&logoColor=FFE27A" alt="Node.js">
+<img src="https://img.shields.io/badge/Electron-0A4A73?style=flat-square&logo=electron&logoColor=FFE27A" alt="Electron">
 
 <br>
 
-## ◼ Projetos em destaque
+## 🐟 Rodadas em destaque
 
 ### Automação de relatórios de auditoria
 Pipeline em Python sobre Databricks e ADLS Gen2 que consolida os dados e gera o relatório final de forma automática, eliminando o trabalho manual de consolidação.
@@ -80,14 +84,14 @@ Plataforma para estudantes compartilharem portfólios e projetos acadêmicos, co
 
 <br>
 
-## ◼ Formação e idiomas
+## 🎁 Bônus (formação e idiomas)
 
 - **Tecnólogo em Análise e Desenvolvimento de Sistemas**, FATEC Rubens Lara (2026)
 - **Idiomas:** Português (nativo) · Inglês (fluente) · Alemão (básico)
 
 <br>
 
-## ◼ Contato
+## 🪙 Insert coin (contato)
 
 Aberto a conversas sobre oportunidades em Dados, BI e Automação (São Paulo/SP, remoto ou internacional).
 

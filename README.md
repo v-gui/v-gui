@@ -47,6 +47,11 @@ Pipeline em Python sobre Databricks e ADLS Gen2 que consolida os dados e gera o 
 Painel em Power BI com modelagem dimensional e medidas em DAX para acompanhar mais de 10 mil processos, com atualização mensal praticamente instantânea.
 **Stack:** Power BI · DAX · Power Query · SQL
 
+### GV Finance
+
+Aplicativo desktop de gestão financeira pessoal que reúne transações, cartões de crédito, investimentos e criptoativos em um único painel offline-first. Consolida o patrimônio mês a mês, calcula a saúde financeira, controla faturas e parcelamentos e acompanha a carteira (renda fixa/CDI, ações e FIIs da B3, cripto on-chain) com cotações atualizadas. 
+**Stack:** Electron · React · TypeScript · Node.js · Fastify · Prisma · SQLite · Tailwind CSS · Recharts
+
 ### AcadeMe
 Plataforma para estudantes compartilharem portfólios e projetos acadêmicos, conectando talento universitário ao mercado de trabalho.
 **Stack:** React · Node.js · TypeScript

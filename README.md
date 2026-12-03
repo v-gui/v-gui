@@ -1,47 +1,69 @@
-# Olá, eu sou o Guilherme Vieira Pereira 👋
+<h1 align="center">Guilherme Vieira Pereira</h1>
 
-### 👨‍💻 Tech & Economy | Analista de Dados & Desenvolvedor Full Stack
+<p align="center">
+  <b>Analista de Dados &amp; Automação</b><br>
+  Python · SQL · Power BI · Databricks
+</p>
 
-Profissional de tecnologia com um background estratégico em **Economia**. Especialista em traduzir requisitos de negócio complexos em soluções técnicas robustas. Meu foco é unir a análise de dados com o desenvolvimento de software para impulsionar a rentabilidade e a eficiência operacional.
-
----
-
-### 🛠️ Minhas Especialidades
-
-* **Data & Analytics:** Python, SQL, Power BI e Alteryx.
-* **Software Development:** React, TypeScript, Node.js.
-* **Business Intelligence:** Dashboards estratégicos, Automação de Processos e ETL.
-* **Conhecimento Teórico:** Pensamento Analítico e Visão de Longo Prazo.
+<p align="center">
+  <a href="https://www.linkedin.com/in/guilhermevieirap/"><img src="https://img.shields.io/badge/LinkedIn-0A2540?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:guiilhermev99@gmail.com"><img src="https://img.shields.io/badge/E--mail-0A2540?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <img src="https://img.shields.io/badge/Santos%2C%20SP-0A2540?style=flat-square" alt="Localização">
+</p>
 
 ---
 
-### 🚀 Projeto em Destaque: AcadeMe
-Estou desenvolvendo o **AcadeMe**, uma plataforma voltada para estudantes compartilharem seus portfólios e projetos acadêmicos, conectando talento universitário ao mercado de trabalho.
-* **Stack:** React | Node.js | TypeScript
+## Sobre
+
+Atuo como **Specialist, Automation na PwC Brasil** desde 2023, transformando processos manuais em rotinas automatizadas e dados em painéis de apoio à decisão. Sou tecnólogo em Análise e Desenvolvimento de Sistemas pela FATEC Rubens Lara.
+
+Meu foco é entregar soluções confiáveis e escaláveis, com impacto mensurável em tempo, qualidade e controle.
+
+- Automação de relatórios de auditoria interna: de **8–16 horas para poucos minutos**
+- Controles de auditoria contínua que reduziram em **até 90%** o esforço manual
+- Dashboard de gestão de contingências jurídicas com **mais de 10 mil processos**, com atualização mensal de **3–4 horas para cerca de 10 minutos**
 
 ---
 
-### 📊 Estatísticas do GitHub
+## Competências
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=v-gui&show_icons=true&theme=vision-friendly-dark&hide_border=true&title_color=30A3DC&icon_color=E94D5F" alt="Estatísticas do GitHub" />
-  
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=v-gui&layout=compact&theme=vision-friendly-dark&hide_border=true&title_color=30A3DC" alt="Linguagens mais usadas" />
-</div>
+| Área | Tecnologias |
+| :--- | :--- |
+| **Linguagens e análise** | Python (Pandas, NumPy, OpenPyXL, python-pptx, Matplotlib), SQL |
+| **Dados e nuvem** | Databricks, Azure Data Lake Storage Gen2, MySQL |
+| **Business Intelligence** | Power BI (DAX, Power Query), Alteryx |
+| **Automação** | Power Platform (Power Apps, Power Automate, Dataverse), SharePoint |
+| **Desenvolvimento web** | React, TypeScript, Node.js |
 
 ---
 
-### 🌐 Conecte-se Comigo
+## Projetos em destaque
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/guilhermevieirap/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a>
-  <a href="mailto:guiilhermev99@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>  
-</div>
+### Automação de relatórios de auditoria
+Pipeline em Python sobre Databricks e ADLS Gen2 que consolida os dados e gera o relatório final de forma automática, eliminando o trabalho manual de consolidação.
+**Stack:** Python · Pandas · OpenPyXL · python-pptx · Databricks · ADLS Gen2
 
-<br />
+### Dashboard de gestão de contingências jurídicas
+Painel em Power BI com modelagem dimensional e medidas em DAX para acompanhar mais de 10 mil processos, com atualização mensal praticamente instantânea.
+**Stack:** Power BI · DAX · Power Query · SQL
 
-> *"A tecnologia é o principal motor da eficiência econômica."*
+### AcadeMe
+Plataforma para estudantes compartilharem portfólios e projetos acadêmicos, conectando talento universitário ao mercado de trabalho.
+**Stack:** React · Node.js · TypeScript
+
+> Os projetos corporativos acima são apresentados de forma resumida; os repositórios públicos usam dados fictícios.
+
+---
+
+## Formação e idiomas
+
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**, FATEC Rubens Lara (2026)
+- **Português:** nativo · **Inglês:** fluente **Alemão:** básico
+
+---
+
+## Contato
+
+Aberto a conversas sobre oportunidades em Dados, BI e Automação (São Paulo/SP, remoto ou internacional).
+
+[LinkedIn](https://www.linkedin.com/in/guilhermevieirap/) · [guiilhermev99@gmail.com](mailto:guiilhermev99@gmail.com)

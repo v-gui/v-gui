@@ -15,7 +15,7 @@
 
 ## Sobre
 
-Atuo como **Specialist, Automation na PwC Brasil** desde 2023, transformando processos manuais em rotinas automatizadas e dados em painéis de apoio à decisão. Sou tecnólogo em Análise e Desenvolvimento de Sistemas pela FATEC Rubens Lara.
+Atuo como **Analista de dados na PwC Brasil** desde 2023, transformando processos manuais em rotinas automatizadas e dados em painéis de apoio à decisão. Sou tecnólogo em Análise e Desenvolvimento de Sistemas pela FATEC Rubens Lara.
 
 Meu foco é entregar soluções confiáveis e escaláveis, com impacto mensurável em tempo, qualidade e controle.
 
